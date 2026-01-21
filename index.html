@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Password Visibilty Toggle</h3>
+    <input type="password" id="pass">
+    <br>
+    <input type="checkbox" id="check" onclick="press()" >
+    <label >Show Password</label>
+    <script>
+        function press(){
+            if(document.getElementById("check").checked){
+                document.getElementById("pass").type="text";
+            }
+            else{
+                document.getElementById("pass").type="password";
+
+            }
+        }
+    </script>
+</body>
+</html>
